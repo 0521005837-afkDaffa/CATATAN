@@ -1,0 +1,20 @@
+#Banjir bot
+ide:Bot mendeteksi angka atau batas garis air pada tiang di sungai/kanal untuk mengukur tinggi genangan secara otomatis.
+
+##tools:
+  discord
+  teachable machine(M6L1-L4)
+    [visi komputer 
+- Kumpulan data
+- Pelatihan dan validasi model visi komputer
+- Perpustakaan CV
+- Dasar-dasar pembelajaran mesin]
+
+VS code 
+
+##commands
+!go >> Menjalankan kode dan bot
+!banjir >> mendeteksi keadaan dengan gambar yang dikirim
+!check >> menunjukkan hasil dari analisa
+!ok >> mengakhiri kode
+  
